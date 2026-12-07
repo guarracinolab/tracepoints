@@ -11,7 +11,7 @@ keywords = ["bioinformatics", "alignment", "compression"]
 
 [dependencies]
 #lib_wfa2 = { path = "/home/guarracino/Dropbox/git/lib_wfa2"}
-lib_wfa2 = { git = "https://github.com/AndreaGuarracino/lib_wfa2", rev = "c61917a3705126567d04873f76273ac9b368afcc" }
+lib_wfa2 = { git = "https://github.com/AndreaGuarracino/lib_wfa2", rev = "b46edf73b0ae81aca02f55786a307f106509624e" }
 
 [dev-dependencies]
 # Used by es2bit_bench to measure gzip-compressed byte sizes.
