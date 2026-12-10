@@ -11,10 +11,10 @@ keywords = ["bioinformatics", "alignment", "compression"]
 
 [dependencies]
 #lib_wfa2 = { path = "/home/guarracino/Dropbox/git/lib_wfa2"}
-lib_wfa2 = { git = "https://github.com/AndreaGuarracino/lib_wfa2", rev = "409aa9cc980cfb03d58b5d6042f393d8d87f22cc" }
+lib_wfa2 = { git = "https://github.com/AndreaGuarracino/lib_wfa2", rev = "05aff6313dac58c5fe556591f4a1b1338670121d" }
 
 [dev-dependencies]
 # Used by es2bit_bench to measure gzip-compressed byte sizes.
 flate2 = "1"
 # Used by es2bit_bench to encode the tracepoint streams exactly as TPA does.
-tpa = { git = "https://github.com/AndreaGuarracino/tpa", rev = "ba4c372c8b18152711eefbd83bef88157af92271" }
+tpa = { git = "https://github.com/AndreaGuarracino/tpa", rev = "455663a98be50fae3b802c69c99c9762861defb3" }
