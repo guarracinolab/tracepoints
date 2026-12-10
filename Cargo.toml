@@ -17,4 +17,4 @@ lib_wfa2 = { git = "https://github.com/AndreaGuarracino/lib_wfa2", rev = "05aff6
 # Used by es2bit_bench to measure gzip-compressed byte sizes.
 flate2 = "1"
 # Used by es2bit_bench to encode the tracepoint streams exactly as TPA does.
-tpa = { git = "https://github.com/AndreaGuarracino/tpa", rev = "ba4c372c8b18152711eefbd83bef88157af92271" }
+tpa = { git = "https://github.com/AndreaGuarracino/tpa", rev = "455663a98be50fae3b802c69c99c9762861defb3" }
